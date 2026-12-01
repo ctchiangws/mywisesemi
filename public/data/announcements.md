@@ -1,9 +1,9 @@
 
 # Company Announcements
-## Last update: 2026-11-20
+## Last update: 2026-12-01
 ---
 ## HR 通知
-**Date: 2026-11-20**
+**Date: 2026-12-01**
 更新組織表,請參考共享文件->公司組織圖。
 
 ## HR 通知

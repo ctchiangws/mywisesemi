@@ -86,6 +86,10 @@ const translations: Translations = {
     'en': 'Continuous Improvement',
     'zh': '持續改善',
   },
+  'quality.iso_badge': {
+    'en': 'ISO 9001 Certified',
+    'zh': '通過 ISO 9001 認證',
+  },
   'quality.learn_more': {
     'en': 'View Full Quality Policy',
     'zh': '查看完整品質政策',

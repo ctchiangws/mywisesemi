@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { ShieldCheck, Scale, Users, TrendingUp, ChevronRight } from 'lucide-react';
+import { BadgeCheck, ShieldCheck, Scale, Users, TrendingUp, ChevronRight } from 'lucide-react';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const QualityPolicy = () => {
@@ -15,11 +15,15 @@ const QualityPolicy = () => {
   ];
 
   return (
-    <section className="mb-6 rounded-lg shadow-md bg-gradient-to-r from-wisesemi-dark via-wisesemi to-wisesemi-dark text-white overflow-hidden">
+    <section className="mb-6 rounded-2xl shadow-lg bg-gradient-to-r from-wisesemi-dark via-wisesemi to-wisesemi-dark text-white overflow-hidden">
       <div className="flex flex-col md:flex-row items-center gap-3 p-3 md:p-4">
         <div className="flex flex-row items-center md:items-start gap-2 md:flex-col text-center md:text-left md:w-1/3 md:border-r md:border-white/20 md:pr-4">
           <span className="text-xs font-semibold uppercase tracking-widest text-wisesemi-light/90">
             {t('quality.label')}
+          </span>
+          <span className="inline-flex items-center gap-1 rounded-full bg-amber-400 text-wisesemi-dark px-2.5 py-0.5 text-xs font-bold shadow">
+            <BadgeCheck className="h-3.5 w-3.5" />
+            {t('quality.iso_badge')}
           </span>
           <p className="text-base md:text-lg font-bold italic leading-tight">
             {t('quality.slogan')}

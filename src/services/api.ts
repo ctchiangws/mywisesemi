@@ -103,7 +103,8 @@ export const eventsApi = {
         title: item.title,
         date: item.date,
         time: item.time,
-        location: item.location
+        location: item.location,
+        link: item.link
       }));
     } catch (error) {
       console.error('Error loading events:', error);

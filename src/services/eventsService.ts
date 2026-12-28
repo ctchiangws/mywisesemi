@@ -5,6 +5,7 @@ export interface ParsedEvent {
   date: string;
   time: string;
   location: string;
+  link?: string;
 }
 
 export const eventsService = {
@@ -26,14 +27,17 @@ export const eventsService = {
             title: currentEvent.title || '',
             date: this.formatDate(currentEvent.date || ''),
             time: currentEvent.time || '',
-            location: currentEvent.location || ''
+            location: currentEvent.location || '',
+            link: currentEvent.link
           });
         }
         
-        // Start new event
-        currentEvent = {
-          title: line.substring(3).trim()
-        };
+        // Start new event. A title written as [text](url) links to url.
+        const heading = line.substring(3).trim();
+        const linkMatch = heading.match(/^\[(.+)\]\((\S+)\)$/);
+        currentEvent = linkMatch
+          ? { title: linkMatch[1].trim(), link: linkMatch[2] }
+          : { title: heading };
       } else if (line.startsWith('**Date:')) {
         currentEvent.date = line.replace('**Date:', '').replace('**', '').trim();
       } else if (line.startsWith('**Time:')) {
@@ -50,7 +54,8 @@ export const eventsService = {
         title: currentEvent.title || '',
         date: this.formatDate(currentEvent.date || ''),
         time: currentEvent.time || '',
-        location: currentEvent.location || ''
+        location: currentEvent.location || '',
+        link: currentEvent.link
       });
     }
     

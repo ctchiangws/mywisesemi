@@ -31,6 +31,7 @@ export interface Event {
   date: string;
   time: string;
   location: string;
+  link?: string;
 }
 
 export interface Document {

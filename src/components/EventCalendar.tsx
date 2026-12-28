@@ -21,7 +21,20 @@ const EventItem = ({ event }: { event: Event }) => {
       </div>
       <div className="flex-grow">
         <div className="flex items-center gap-2">
-          <h3 className="font-medium text-wisesemi-dark">{event.title}</h3>
+          <h3 className="font-medium text-wisesemi-dark">
+            {event.link ? (
+              <a
+                href={event.link}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-wisesemi hover:text-wisesemi-dark underline"
+              >
+                {event.title}
+              </a>
+            ) : (
+              event.title
+            )}
+          </h3>
           <NewBadge show={isNew} size="sm" />
         </div>
         <div className="flex items-center text-xs text-gray-500 mt-1">

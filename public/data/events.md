@@ -1,6 +1,6 @@
 # Upcoming Events
 
-## 智騰半導體 尾牙饗宴
+## [智騰半導體 尾牙饗宴](/data/documents/2026_end_party.jpg)
 **Date: Jan 20, 2027**
 **Time: 18:00**
 **Location:  國賓大飯店 11F 竹萱廳**

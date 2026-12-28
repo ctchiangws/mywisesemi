@@ -18,7 +18,7 @@ const Index = () => {
   const { t } = useLanguage();
 
   return (
-    <div className="min-h-screen flex flex-col bg-gray-50">
+    <div className="min-h-screen flex flex-col bg-background">
       <Header />
 
       <main className="flex-1 container mx-auto px-4 py-6">
@@ -60,7 +60,7 @@ const Index = () => {
         </div>
       </main>
       
-      <footer className="bg-wisesemi-dark text-white p-4 text-center text-sm">
+      <footer className="bg-wisesemi-dark text-white/80 p-5 text-center text-xs tracking-wide">
         <p>{t('footer.copyright')}</p>
       </footer>
     </div>

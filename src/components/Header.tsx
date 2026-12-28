@@ -9,7 +9,7 @@ const Header = () => {
   const { t } = useLanguage();
   
   return (
-    <header className="bg-gradient-to-r from-wisesemi-dark to-wisesemi w-full py-4 px-6 shadow-md">
+    <header className="bg-gradient-to-r from-wisesemi-dark via-wisesemi-dark to-wisesemi w-full py-3 px-6 shadow-lg sticky top-0 z-40 border-b border-white/10">
       <div className="flex justify-between items-center">
         <Link to="/" className="flex items-center">
           <img 
@@ -17,16 +17,16 @@ const Header = () => {
             alt="WiseSemi Logo" 
             className="h-10 mr-3" 
           />
-          <h1 className="text-white text-2xl font-bold">{t('intranet')}</h1>
+          <h1 className="text-white text-xl md:text-2xl font-semibold tracking-tight">{t('intranet')}</h1>
         </Link>
         <div className="flex items-center space-x-4">
           <LanguageSelector />
           <Link 
             to="/admin" 
-            className="text-white hover:text-wisesemi-light transition-colors"
+            className="text-white/80 hover:text-white hover:bg-white/10 rounded-full p-2 transition-colors"
             title={t('admin')}
           >
-            <Settings className="h-6 w-6" />
+            <Settings className="h-5 w-5" />
           </Link>
         </div>
       </div>

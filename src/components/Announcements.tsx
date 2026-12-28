@@ -15,7 +15,7 @@ const AnnouncementItem = ({ announcement }: { announcement: Announcement }) => {
   return (
     <div 
       key={announcement.id} 
-      className={`p-3 rounded-lg ${announcement.important ? 'bg-wisesemi-light border-l-4 border-wisesemi' : 'bg-gray-50'}`}
+      className={`p-3 rounded-xl border ${announcement.important ? 'bg-wisesemi-light border-wisesemi/30' : 'bg-slate-50/70 border-slate-100'}`}
     >
       <div className="flex justify-between items-start">
         <div className="flex items-center gap-2">

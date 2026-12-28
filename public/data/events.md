@@ -2,8 +2,8 @@
 
 ## [智騰半導體 尾牙饗宴](/data/documents/2026_end_party.jpg)
 **Date: Jan 20, 2027**
-**Time: 18:00**
-**Location:  國賓大飯店 11F 竹萱廳**
+**Time: 18:00-21:00**
+**Location:  新竹國賓大飯店 11F 竹萱廳**
 
 ## 智騰半導體 聖誕下午茶
 **Date: Dec 24, 2026**

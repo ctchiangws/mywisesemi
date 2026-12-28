@@ -12,7 +12,6 @@ import LifeInWisesemi from '@/components/LifeInWisesemi';
 import DailyTools from '@/components/DailyTools';
 import ProjectTools from '@/components/ProjectTools';
 import WiseFormSummary from '@/components/WiseFormSummary';
-import QualityPolicy from '@/components/QualityPolicy';
 import { useLanguage } from '@/contexts/LanguageContext';
 
 const ChineseIndex = () => {
@@ -23,7 +22,6 @@ const ChineseIndex = () => {
       <Header />
 
       <main className="flex-1 container mx-auto px-4 py-6">
-        <QualityPolicy />
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
           {/* Left Column - Daily Tools, Project Tools, Departments */}
           <div className="flex flex-col space-y-6">

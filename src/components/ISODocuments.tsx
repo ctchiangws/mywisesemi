@@ -1,7 +1,7 @@
 
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { FileText, ShieldCheck } from 'lucide-react';
+import { ChevronRight, FileText, Scale, ShieldCheck, TrendingUp, Users } from 'lucide-react';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { useLanguage } from '@/contexts/LanguageContext';
 
@@ -29,6 +29,13 @@ const ISODocuments = () => {
     }
   ];
 
+  const pillars = [
+    { icon: Scale, label: t('quality.pillar1') },
+    { icon: Users, label: t('quality.pillar2') },
+    { icon: ShieldCheck, label: t('quality.pillar3') },
+    { icon: TrendingUp, label: t('quality.pillar4') },
+  ];
+
   return (
     <Card className="h-full">
       <CardHeader className="pb-2">
@@ -38,6 +45,26 @@ const ISODocuments = () => {
         </CardTitle>
       </CardHeader>
       <CardContent>
+        <div className="mb-3 rounded-lg bg-wisesemi-light/60 p-2">
+          <div className="grid grid-cols-2 gap-1.5">
+            {pillars.map(({ icon: Icon, label }) => (
+              <div
+                key={label}
+                className="flex items-center gap-1.5 rounded-md bg-white px-2 py-1 text-xs font-medium text-wisesemi-dark"
+              >
+                <Icon className="h-3.5 w-3.5 text-wisesemi shrink-0" />
+                <span>{label}</span>
+              </div>
+            ))}
+          </div>
+          <Link
+            to="/documents/quality-policy"
+            className="mt-1.5 flex items-center justify-end gap-0.5 text-xs text-wisesemi hover:text-wisesemi-dark"
+          >
+            {t('quality.learn_more')}
+            <ChevronRight className="h-3 w-3" />
+          </Link>
+        </div>
         <ul className="space-y-1">
           {isoDocuments.map((doc) => (
             <li key={doc.id}>
